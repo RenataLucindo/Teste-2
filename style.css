@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #111;
+    color: white;
+}
+#start-screen, #end-screen {
+    margin-top: 100px;
+}
+#visor img {
+    width: 80%;
+    margin: 20px auto;
+}
+#box {
+    margin-top: 30px;
+}
+#semaforo img {
+    width: 100px;
+}
+#car-animation img {
+    width: 200px;
+    animation: moveCar 2s linear forwards;
+}
+@keyframes moveCar {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+}
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    background-color: #28a745;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
